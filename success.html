@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263328">
+  <title>Arizangiz qabul qilindi — Basitovich</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body.success-page{min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(135deg,#1e2c22,#40543b);font-family:"DM Sans",sans-serif}
+    .success-card{width:min(560px,100%);background:#fbfcf7;padding:58px 34px;text-align:center;box-shadow:0 30px 90px #0004;border-radius:8px}
+    .success-icon{width:82px;height:82px;margin:0 auto 24px;border-radius:50%;display:grid;place-items:center;background:#eaf5d9;color:#547d2b;font-size:43px}
+    .success-card h1{font:800 clamp(30px,6vw,43px)/1.15 Manrope,sans-serif;letter-spacing:-1.5px;color:#263328;margin:0 0 14px}
+    .success-card p{color:#6f786b;line-height:1.8;margin:0 auto 24px;max-width:390px}
+    .success-count{font-size:12px;color:#829075;margin:20px 0}
+    .success-card .button{justify-content:center}
+  </style>
+</head>
+<body class="success-page">
+  <main class="success-card">
+    <div class="success-icon">✓</div>
+    <div class="eyebrow dark" style="justify-content:center;margin-bottom:16px">BASITOVICH • BRON</div>
+    <h1>Arizangiz qabul qilindi!</h1>
+    <p>Sizni kutib qolamiz! Tez orada siz bilan bog‘lanamiz. Bizni tanlaganingiz uchun rahmat.</p>
+    <a class="button button-dark" href="/">Bosh sahifaga qaytish ↗</a>
+    <div class="success-count"><span id="seconds">10</span> soniyadan so‘ng bosh sahifaga avtomatik qaytasiz.</div>
+  </main>
+  <script>
+    let seconds = 10;
+    const label = document.getElementById('seconds');
+    const timer = setInterval(() => {
+      seconds -= 1;
+      label.textContent = seconds;
+      if (seconds <= 0) {
+        clearInterval(timer);
+        window.location.replace('/');
+      }
+    }, 1000);
+  </script>
+</body>
+</html>

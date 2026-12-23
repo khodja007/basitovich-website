@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Basitovich — orzuingizdagi uyni toping.">
+  <title>Basitovich — Sizning mukammal uyingiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-mark">B</span><span>basitovich<span class="logo-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#homes">Uylar</a><a href="#services">Xizmatlar</a><a href="#products">Mahsulotlar</a><a href="#about">Biz haqimizda</a><a href="#contact">Aloqa</a>
+    </nav>
+    <a class="header-cta" href="#contact">Maslahat olish <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YANGI HAYOTINGIZ SHU YERDAN BOSHLANADI</div>
+        <h1>Sizning mukammal<br>uyingiz <em>sizni kutmoqda.</em></h1>
+        <p>Biz sizga shunchaki uy emas, o'zingizni baxtli his qiladigan makonni topishda yordam beramiz.</p>
+        <a class="button button-light" href="#homes">Uylarni ko'rish <span>↗</span></a>
+        <div class="hero-note"><span class="note-stars">★★★★★</span><span>500+ mijoz bizga ishonadi</span></div>
+      </div>
+      <div class="hero-bottom">
+        <span>01 / 03</span><span class="hero-bottom-line"></span><span>YASHASH UCHUN YANGI MANZIL</span>
+      </div>
+      <div class="hero-floating"><strong>12+</strong><span>yillik tajriba</span></div>
+    </section>
+
+    <section class="section properties" id="homes">
+      <div class="section-heading">
+        <div><div class="eyebrow dark"><span class="eyebrow-line"></span> SIZ UCHUN TANLADIK</div><h2>Mashhur <em>uylar</em> tanlovi</h2></div>
+        <a class="text-link" href="#homes">Barcha uylar <span>↗</span></a>
+      </div>
+      <div class="property-grid" id="propertyGrid">
+        <article class="property-card" data-location="Toshkent" data-type="Villa" data-price="400">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=85" alt="Zamonaviy villa"><span class="tag">SOTUVDA</span><button class="heart" aria-label="Sevimlilarga qo'shish">♡</button></div>
+          <div class="property-info"><div class="property-location">⌖ Toshkent, O'zbekiston</div><h3>Modern Hills Villa</h3><div class="features"><span>▣ 4 xona</span><span>⌂ 320 m²</span><span>♧ 2 qavat</span></div><div class="property-footer"><strong>$400</strong><button class="book-btn" data-name="Modern Hills Villa" data-price="$400">Bron qilish ↗</button></div></div>
+        </article>
+        <article class="property-card" data-location="Samarqand" data-type="Hovli" data-price="350">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Minimalistik hovli"><span class="tag tag-dark">YANGI</span><button class="heart" aria-label="Sevimlilarga qo'shish">♡</button></div>
+          <div class="property-info"><div class="property-location">⌖ Samarqand, O'zbekiston</div><h3>Garden Residence</h3><div class="features"><span>▣ 5 xona</span><span>⌂ 280 m²</span><span>♧ Hovli</span></div><div class="property-footer"><strong>$350</strong><button class="book-btn" data-name="Garden Residence" data-price="$350">Bron qilish ↗</button></div></div>
+        </article>
+        <article class="property-card" data-location="Jakarta" data-type="Kvartira" data-price="670">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=85" alt="Zamonaviy uy interyeri"><span class="tag">TOP TANLOV</span><button class="heart" aria-label="Sevimlilarga qo'shish">♡</button></div>
+          <div class="property-info"><div class="property-location">⌖ Jakarta, Indoneziya</div><h3>Urban Sky Apartment</h3><div class="features"><span>▣ 3 xona</span><span>⌂ 145 m²</span><span>♧ 12-qavat</span></div><div class="property-footer"><strong>$670</strong><button class="book-btn" data-name="Urban Sky Apartment" data-price="$670">Bron qilish ↗</button></div></div>
+        </article>
+
+        <article class="property-card" data-location="Toshkent" data-type="Villa" data-price="350">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Luxury Garden House"><span class="tag">ZAMONAVIY</span><button class="heart" aria-label="Sevimlilarga qo'shish">♡</button></div>
+          <div class="property-info"><div class="property-location">⌖ Toshkent, O'zbekiston</div><h3>Luxury Garden House</h3><div class="features"><span>▣ 4 xona</span><span>⌂ 260 m²</span><span>♧ Hovli</span></div><div class="property-footer"><strong>$350</strong><button class="book-btn" data-name="Luxury Garden House" data-price="$350">Bron qilish ↗</button></div></div>
+        </article>
+        <article class="property-card" data-location="Buxoro" data-type="Hovli" data-price="280">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=85" alt="Bukhara Family Home"><span class="tag">OILA UCHUN</span><button class="heart" aria-label="Sevimlilarga qo'shish">♡</button></div>
+          <div class="property-info"><div class="property-location">⌖ Buxoro, O'zbekiston</div><h3>Bukhara Family Home</h3><div class="features"><span>▣ 5 xona</span><span>⌂ 300 m²</span><span>♧ 2 qavat</span></div><div class="property-footer"><strong>$280</strong><button class="book-btn" data-name="Bukhara Family Home" data-price="$280">Bron qilish ↗</button></div></div>
+        </article>
+        <article class="property-card" data-location="Samarqand" data-type="Villa" data-price="520">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=85" alt="Samarkand Panorama"><span class="tag">PREMIUM</span><button class="heart" aria-label="Sevimlilarga qo'shish">♡</button></div>
+          <div class="property-info"><div class="property-location">⌖ Samarqand, O'zbekiston</div><h3>Samarkand Panorama</h3><div class="features"><span>▣ 6 xona</span><span>⌂ 390 m²</span><span>♧ Basseyn</span></div><div class="property-footer"><strong>$520</strong><button class="book-btn" data-name="Samarkand Panorama" data-price="$520">Bron qilish ↗</button></div></div>
+        </article>
+        <article class="property-card" data-location="Chorvoq" data-type="Dacha" data-price="450">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="Mountain Lake Dacha"><span class="tag">DAM OLISH</span><button class="heart" aria-label="Sevimlilarga qo'shish">♡</button></div>
+          <div class="property-info"><div class="property-location">⌖ Chorvoq, O'zbekiston</div><h3>Mountain Lake Dacha</h3><div class="features"><span>▣ 3 xona</span><span>⌂ 180 m²</span><span>♧ Tog' manzarasi</span></div><div class="property-footer"><strong>$450</strong><button class="book-btn" data-name="Mountain Lake Dacha" data-price="$450">Bron qilish ↗</button></div></div>
+        </article>
+        <article class="property-card" data-location="Toshkent" data-type="Kvartira" data-price="190">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600607688044-bbe7c990c8a8?auto=format&fit=crop&w=1100&q=85" alt="City Comfort Apartment"><span class="tag">SHAHARDA</span><button class="heart" aria-label="Sevimlilarga qo'shish">♡</button></div>
+          <div class="property-info"><div class="property-location">⌖ Toshkent, O'zbekiston</div><h3>City Comfort Apartment</h3><div class="features"><span>▣ 2 xona</span><span>⌂ 95 m²</span><span>♧ Markaz</span></div><div class="property-footer"><strong>$190</strong><button class="book-btn" data-name="City Comfort Apartment" data-price="$190">Bron qilish ↗</button></div></div>
+        </article>
+        <article class="property-card" data-location="Farg'ona" data-type="Hovli" data-price="240">
+          <div class="property-image"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1100&q=85" alt="Green Valley Residence"><span class="tag">YANGI</span><button class="heart" aria-label="Sevimlilarga qo'shish">♡</button></div>
+          <div class="property-info"><div class="property-location">⌖ Farg'ona, O'zbekiston</div><h3>Green Valley Residence</h3><div class="features"><span>▣ 4 xona</span><span>⌂ 220 m²</span><span>♧ Bog'</span></div><div class="property-footer"><strong>$240</strong><button class="book-btn" data-name="Green Valley Residence" data-price="$240">Bron qilish ↗</button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>Bu filterlar bo'yicha uy topilmadi. Boshqa parametrlarni tanlang.</p>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="services-copy"><div class="eyebrow"><span class="eyebrow-line"></span> BIZNING XIZMATLAR</div><h2>Uy topish jarayoni<br><em>oson va yoqimli.</em></h2><p>Har bir qadamda yoningizdamiz. Mutaxassislarimiz sizning ehtiyojingizni tinglaydi va eng yaxshi yechimni taklif qiladi.</p><a class="button button-light" href="#contact">Biz bilan bog'laning <span>↗</span></a></div>
+      <div class="service-list">
+        <div class="service-item"><span class="service-number">01</span><div><h3>Uy tanlash</h3><p>Talablaringiz va byudjetingizga mos uylarni topamiz.</p></div><span class="service-arrow">↗</span></div>
+        <div class="service-item"><span class="service-number">02</span><div><h3>Huquqiy yordam</h3><p>Hujjatlarni tekshirish va bitimni xavfsiz rasmiylashtirish.</p></div><span class="service-arrow">↗</span></div>
+        <div class="service-item"><span class="service-number">03</span><div><h3>Investitsiya maslahati</h3><p>Ko'chmas mulkingiz qiymatini to'g'ri baholashga yordam beramiz.</p></div><span class="service-arrow">↗</span></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85" alt="Yorug' va zamonaviy uy"></div>
+      <div class="about-copy"><div class="eyebrow dark"><span class="eyebrow-line"></span> BIZ HAQIMIZDA</div><h2>Biz uy emas,<br><em>his-tuyg'u</em> topamiz.</h2><p>Basitovich — ko'chmas mulk sohasidagi ishonchli hamkoringiz. Biz sifat, halollik va mijozlarimizning xotirjamligini birinchi o'ringa qo'yamiz.</p><div class="stats"><div><strong>12+</strong><span>Yillik tajriba</span></div><div><strong>850+</strong><span>Sotilgan uylar</span></div><div><strong>98%</strong><span>Mamnun mijozlar</span></div></div></div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="section-heading"><div><div class="eyebrow dark"><span class="eyebrow-line"></span> QO'SHIMCHA IMKONIYATLAR</div><h2>Yangi uy uchun <em>hammasi.</em></h2></div></div>
+      <div class="product-grid">
+        <div class="product-tile"><span class="tile-icon">⌂</span><h3>Interyer dizayni</h3><p>Uyingizni didingizga mos tarzda bezang.</p><a href="#contact">Batafsil ↗</a></div>
+        <div class="product-tile"><span class="tile-icon">✧</span><h3>Ta'mirlash</h3><p>Professional jamoa bilan yangi ko'rinish.</p><a href="#contact">Batafsil ↗</a></div>
+        <div class="product-tile"><span class="tile-icon">▤</span><h3>Ko'chmas mulk bahosi</h3><p>Bozor narxini aniq va xolis baholash.</p><a href="#contact">Batafsil ↗</a></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div><div class="eyebrow"><span class="eyebrow-line"></span> ALOQA</div><h2>Keyingi manzilingizni<br><em>birga topamiz.</em></h2><p>Savolingiz bormi? Bizga qo'ng'iroq qiling — sizga mamnuniyat bilan yordam beramiz.</p>
+        <a class="button button-light call-button" href="tel:+998907054004">Qo'ng'iroq qilish <span>↗</span></a>
+        <div class="phone-number">+998 90 705 40 04</div>
+      </div>
+      <div class="contact-card">
+        <span class="contact-card-label">TELEFON ORQALI BOG'LANING</span>
+        <a href="tel:+998907054004" class="contact-phone">+998 90 705 40 04</a>
+        <p>Bron qilish uchun uy kartasidagi “Bron qilish” tugmasini bosing va so'rov yuboring.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><a class="logo logo-footer" href="#home"><span class="logo-mark">B</span><span>basitovich<span class="logo-dot">.</span></span></a><span>© 2025 Basitovich. Barcha huquqlar himoyalangan.</span><a href="#home">Yuqoriga ↑</a></footer>
+
+  <dialog id="bookingDialog" class="details-dialog booking-dialog">
+    <button class="dialog-close" aria-label="Yopish">×</button>
+    <div class="eyebrow dark">UYNI BRON QILISH</div>
+    <h2 id="bookingName">Bron qilish</h2>
+    <p class="booking-price" id="bookingPrice"></p>
+    <form id="bookingForm" class="booking-form">
+      <label>Sana <input type="date" id="bookingDate" required></label>
+      <label>Vaqt <input type="time" id="bookingTime" required></label>
+      <label>Telefon raqamingiz <input type="tel" id="bookingPhone" placeholder="+998 90 123 45 67" required pattern="[+0-9()\s-]{9,}" /></label>
+      <button class="button button-dark" type="submit">Zayavka yuborish <span>↗</span></button>
+      <small id="bookingMessage" role="status"></small>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
